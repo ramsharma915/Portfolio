@@ -57,7 +57,7 @@ function About() {
 
           {/* Buttons */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-4 mt-8">
-            <a href="https://drive.google.com/file/d/1yvQy4DqZT2y5nBRpKENDt_ziYZJKQqWw/view?usp=sharing" download className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#8245ec] to-[#5d32c8] text-white font-semibold text-sm shadow-[0_0_20px_rgba(130,69,236,0.2)] hover:shadow-[0_0_30px_rgba(130,69,236,0.4)] hover:-translate-y-1 transition-all">
+            <a href="https://drive.google.com/file/d/15ZdbJpurJnGDvY9NQREZ9AeglXmvRio0/view?usp=sharing" download className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#8245ec] to-[#5d32c8] text-white font-semibold text-sm shadow-[0_0_20px_rgba(130,69,236,0.2)] hover:shadow-[0_0_30px_rgba(130,69,236,0.4)] hover:-translate-y-1 transition-all">
               <FiDownload size={17} />
               Download CV
             </a>
