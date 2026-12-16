@@ -1,7 +1,7 @@
 import { TypeAnimation } from 'react-type-animation'
 import Tilt from 'react-parallax-tilt'
 import { FiDownload, FiArrowDown } from 'react-icons/fi'
-import ProfileImg from '../../assets/ramsharma.jpeg'
+import ProfileImg from '../../assets/ram_sharma_Professional.png'
 
 function About() {
   return (
@@ -38,17 +38,17 @@ function About() {
           {/* Typing */}
           <div className="mt-6 flex items-center justify-center lg:justify-start gap-2 text-lg sm:text-xl md:text-2xl font-semibold">
             <span className="text-gray-400">I'm a</span>
-            <TypeAnimation sequence={['Web Developer', 1200, 'Frontend Developer', 1200, 'React Developer', 1200]} speed={50} repeat={Infinity} className="text-[#a875ff]" />
+            <TypeAnimation sequence={['MERN Developer', 1200, 'Frontend Developer', 1200,'Backend Developer', 1200, 'React Developer', 1200,'Node Developer', 1200,]} speed={50} repeat={Infinity} className="text-[#a875ff]" />
           </div>
 
           {/* Description */}
           <p className="max-w-2xl mx-auto lg:mx-0 mt-7 text-gray-400 text-sm sm:text-base leading-7">
-            I'm a Frontend Developer passionate about building responsive, interactive and user-friendly websites. I enjoy turning ideas into clean and modern web experiences using React and modern web technologies.
+          I'm a MERN Stack Developer passionate about building responsive, interactive, and user-friendly web applications. I enjoy turning ideas into modern digital experiences using MongoDB, Express.js, React.js, and Node.js, focusing on clean code, scalable solutions, and seamless user experiences'
           </p>
 
           {/* Skills */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-2 mt-6">
-            {['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS', 'TypeScript'].map((skill) => (
+            {['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Redux Toolkit', 'Git', 'GitHub'].map((skill) => (
               <span key={skill} className="px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.03] text-gray-400 text-xs hover:border-[#8245ec]/50 hover:text-[#b084ff] transition">
                 {skill}
               </span>
@@ -57,7 +57,7 @@ function About() {
 
           {/* Buttons */}
           <div className="flex flex-wrap justify-center lg:justify-start gap-4 mt-8">
-            <a href="https://drive.google.com/file/d/1BLwhhbedfqf6BZRpstcH4oGEqedjEzEl/view?usp=drive_link" download className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#8245ec] to-[#5d32c8] text-white font-semibold text-sm shadow-[0_0_20px_rgba(130,69,236,0.2)] hover:shadow-[0_0_30px_rgba(130,69,236,0.4)] hover:-translate-y-1 transition-all">
+            <a href="https://drive.google.com/file/d/1rw7vEHLeg-CS2i3H-4RCyfrNTUe_5Dp-/view?usp=drive_link" download className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#8245ec] to-[#5d32c8] text-white font-semibold text-sm shadow-[0_0_20px_rgba(130,69,236,0.2)] hover:shadow-[0_0_30px_rgba(130,69,236,0.4)] hover:-translate-y-1 transition-all">
               <FiDownload size={17} />
               Download CV
             </a>
@@ -103,7 +103,7 @@ function About() {
 
             {/* Tech Badge */}
             <div className="absolute -top-3 -right-4 sm:-right-8 px-4 py-2 rounded-xl border border-[#8245ec]/20 bg-[#0d091c]/90 backdrop-blur-md">
-              <span className="text-[#a875ff] text-xs font-semibold">React ⚛</span>
+              <span className="text-[#a875ff] text-xs font-semibold">MERN 🍃</span>
             </div>
 
           </div>
