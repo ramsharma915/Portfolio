@@ -47,7 +47,7 @@ function Footer() {
             </button>
 
             <p className="mt-3 max-w-xs text-gray-500 text-sm leading-6">
-              Frontend Developer passionate about building modern and interactive web experiences.
+              MERN Stack Developer passionate about building modern, responsive, and interactive full-stack web applications using React, Node.js, Express.js, and MongoDB.
             </p>
 
           </div>
